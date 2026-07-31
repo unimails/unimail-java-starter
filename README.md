@@ -23,10 +23,9 @@ unimail-java-sdk 的 spring boot 官方依赖
 <dependency>
     <groupId>top.allcloud</groupId>
     <artifactId>spring-boot-starter-unimail</artifactId>
-    <version>1.0.0</version>
+    <version>1.1.0</version>
 </dependency>
 ```
-
 
 2. 设置key
 
@@ -39,14 +38,15 @@ unimail:
 
 可选配置如下：
 
-| 配置项 | 类型 | 默认值 | 说明 |
-| --- | --- | --- | --- |
-| `unimail.enabled` | `boolean` | `true` | 是否启用自动装配 |
-| `unimail.key` | `String` | - | API Key，启用时必填 |
-| `unimail.host` | `String` | - | 自定义 API Host |
-| `unimail.language` | `String` | - | 接口语言 |
+| 配置项             | 类型      | 默认值 | 说明                |
+|--------------------|-----------|--------|---------------------|
+| `unimail.enabled`  | `boolean` | `true` | 是否启用自动装配    |
+| `unimail.key`      | `String`  | -      | API Key，启用时必填 |
+| `unimail.host`     | `String`  | -      | 自定义 API Host     |
+| `unimail.language` | `String`  | -      | 接口语言            |
 
 自动装配生效条件：
+
 - `unimail.enabled=true`（默认）
 - 存在 `unimail.key` 配置
 
