@@ -1,7 +1,5 @@
 # unimail-java-starter
 
-> 当前sdk的版本是v2, 如果你需要用以前的v1版本, 请切换v1分支
-
 unimail-java-sdk 的 spring boot 官方依赖
 
 ## 兼容性
@@ -23,7 +21,7 @@ unimail-java-sdk 的 spring boot 官方依赖
 <dependency>
     <groupId>top.allcloud</groupId>
     <artifactId>spring-boot-starter-unimail</artifactId>
-    <version>1.1.0</version>
+    <version>1.2.0</version>
 </dependency>
 ```
 

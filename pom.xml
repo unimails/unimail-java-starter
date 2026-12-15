@@ -6,7 +6,7 @@
 
     <groupId>top.allcloud</groupId>
     <artifactId>spring-boot-starter-unimail</artifactId>
-    <version>1.1.0</version>
+    <version>1.2.0</version>
 
     <name>spring-boot-starter-unimail</name>
     <description>spring boot package for unimail client</description>
@@ -49,7 +49,7 @@
         <dependency>
             <groupId>top.allcloud</groupId>
             <artifactId>unimail-java-sdk</artifactId>
-            <version>1.1.0</version>
+            <version>1.2.0</version>
         </dependency>
 
         <!-- 自动配置支持 -->
